@@ -1,0 +1,6 @@
+name: ExpTracker
+version: '1.0-SNAPSHOT'
+main: io.github.mateusriff.expTracker.ExpTracker
+api-version: '1.21'
+authors: [ mateusriff ]
+description: Log XP gains over time to a time series database.
